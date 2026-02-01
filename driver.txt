@@ -1,0 +1,8 @@
+(host)$ make
+(host)$ sudo insmod meu_driver.ko
+(host)$ dmesg -w
+sudo rmmod meu_driver
+
+sudo nano /etc/modprobe.d/blacklist.conf
+blacklist uas
+blacklist usb_storage
